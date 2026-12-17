@@ -1,0 +1,11 @@
+# Local environment files. Keep the example files in version control.
+.env
+.env.*
+!.env.example
+
+# Installed dependencies and generated frontend builds.
+node_modules/
+dist/
+
+# Local initialization data.
+init/
