@@ -107,4 +107,3 @@ Example files: [`server/.env.example`](./server/.env.example) and [`client/.env.
 client/   React and Vite dashboard
 server/   Express API, MongoDB models, and monitoring checks
 ```
-# frigga-assignment
